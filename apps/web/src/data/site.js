@@ -1,4 +1,4 @@
-export const LOGO_HORIZONTAL = '/imagens/logo-desafio.png';
+export const LOGO_HORIZONTAL = '/imagens/logo-horizontal.png';
 export const LOGO_CIRCULAR = '/imagens/logo-desafio-branca.png';
 
 export const LOGO_HERO = '/imagens/logo-desafio.png';
@@ -59,7 +59,7 @@ export const COMMUNITY_PHOTOS = [
   { src: 'https://images.hostinger.com/5241c2ad-6ef5-4f3f-ae5b-af9c0e73469b.png', alt: 'Grupo caminhando junto em parque pela manhã', span: '' },
   { src: 'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/f35009e51ae5aa26408a755d31235695.jpg', alt: 'Participante exibindo suas medalhas conquistadas nos desafios', span: '' },
   { src: 'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/8247472a7368f7da79a1edb0ae82d517.jpg', alt: 'Recordista de participações com nove medalhas do desafio', span: '' },
-  { src: 'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/cbcd3252fcc4f66ad26eedfd0211af84.png', alt: 'Medalhas Garra e Força do Desafio Superando Limites', span: 'md:col-span-2' },
+  { src: '/imagens/medalhas.jpg', alt: 'Medalhas Força, Garra, Superação e Conquista do Desafio Superando Limites', span: 'md:col-span-2' },
   { src: 'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/f60c484b85f333a8eeebe000a4976434.jpg', alt: 'Grupo de participantes do Desafio Superando Limites com medalhas e banner', span: 'md:col-span-2' },
   { src: 'https://images.hostinger.com/e49d478f-6b38-4abd-b610-0dc9663b1fd3.png', alt: 'Ciclista em trilha de terra no cerrado', span: '' },
   { src: 'https://images.hostinger.com/4a7b9e17-fcd9-4c8b-941d-8a2e6d184a40.png', alt: 'Corredora comemorando o fim do treino de braços erguidos', span: '' },

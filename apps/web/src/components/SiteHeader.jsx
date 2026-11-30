@@ -22,7 +22,7 @@ export default function SiteHeader() {
     >
       <div className="mx-auto flex h-[68px] max-w-[90rem] items-center justify-between gap-4 px-4 sm:px-6">
         <a href="#inicio" className="flex items-center" aria-label="Desafio Superando Limites — início">
-          <img src={LOGO_HORIZONTAL} alt="Desafio Superando Limites" className="h-14 w-auto" />
+          <img src={LOGO_HORIZONTAL} alt="Desafio Superando Limites" className="h-10 w-auto sm:h-12" />
         </a>
 
         <nav aria-label="Principal" className="hidden items-center gap-7 lg:flex">
