@@ -1,18 +1,11 @@
-export const LOGO_HORIZONTAL =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/79908c2810d8fd3901212d137f56c60a.png';
-export const LOGO_CIRCULAR =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/4654f9c0677dfd4e31ad3acf954039f3.jpg';
+export const LOGO_HORIZONTAL = '/imagens/logo-desafio.png';
+export const LOGO_CIRCULAR = '/imagens/logo-desafio-branca.png';
 
-export const LOGO_HERO =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/16bb65698051e390f2867707b06d380b.png';
-export const LOGO_UFT =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/0a4bfb857811497d3c66a15f49ebb1ce.jpg';
-export const LOGO_SEDUC =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/f8c4b7de565bda175a3a44720ebfea56.jpg';
-export const LOGO_FAPTO =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/acfb3217aa5c4f4645b0b907319b2c0a.jpg';
-export const AWARD_PHOTO =
-  'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/f9eff0d3c44a5b52c371a0154759c9c7.jpg';
+export const LOGO_HERO = '/imagens/logo-desafio.png';
+export const LOGO_UFT = '/imagens/logo-uft.png';
+export const LOGO_SEDUC = '/imagens/logo-seduc.jpg';
+export const LOGO_FAPTO = '/imagens/logo-fapto.png';
+export const AWARD_PHOTO = '/imagens/premio.jpg';
 
 export const INSTAGRAM_URL = 'https://instagram.com/superandolimites_br';
 export const WHATSAPP_URL = 'https://wa.me/5563992072064';
@@ -99,7 +92,7 @@ export const PLANS = [
     price: 'Exclusivo para servidores SEDUC',
     summary: 'Secretaria da Educação',
     logo:
-      'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/f8c4b7de565bda175a3a44720ebfea56.jpg',
+      '/imagens/logo-seduc.jpg',
     logoAlt: 'Logo da Secretaria da Educação do Tocantins',
     modal: 'Exclusivo para funcionários da Secretaria da Educação.',
     url: 'https://docs.google.com/forms/d/e/1FAIpQLScAN-A8-JpcTbP0BNpqiAAJAfrqXP6x1eYID6RRtg9y0aGvmw/viewform',
@@ -111,7 +104,7 @@ export const PLANS = [
     price: 'Exclusivo para servidores UFT',
     summary: 'Universidade Federal do TOCANTINS',
     logo:
-      'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/0a4bfb857811497d3c66a15f49ebb1ce.jpg',
+      '/imagens/logo-uft.png',
     logoAlt: 'Logo da Universidade Federal do Tocantins',
     modal: 'Exclusivo para funcionários da Universidade Federal do Tocantins.',
     url: 'https://docs.google.com/forms/d/e/1FAIpQLSeZcEpIuiyAGvvsPhxsJmStVGI-2c_rEkyHOYgIvaw73smgTw/viewform',

@@ -7,7 +7,7 @@ import SiteHeader from '@/components/SiteHeader';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from '@/components/ui/dialog';
 import { NAV, PROOF, STEPS, GOALS, COMMUNITY_PHOTOS, TESTIMONIALS, PLANS, FAQ, INSTAGRAM_URL, WHATSAPP_URL, LOGO_CIRCULAR, LOGO_HERO, LOGO_UFT, LOGO_SEDUC, LOGO_FAPTO, AWARD_PHOTO } from '@/data/site';
 import { track } from '@/lib/track';
-const HERO_IMG = 'https://horizons-cdn.hostinger.com/f3d80360-0baa-4fb1-ac34-88b79a22b86b/9deab1bc9d6de35359fa1bf4e26665fd.png';
+const HERO_IMG = '/imagens/capa.jpg';
 const ABOUT_IMG = 'https://images.hostinger.com/4d38b2b9-bc9f-4090-b3ec-732a82cf6940.png';
 const SHOE_IMG = 'https://images.hostinger.com/9f0f8bd6-303e-4bcd-8951-2a95f3b1f662.png';
 const PIX_KEY = '63 99207 2064';
@@ -368,7 +368,7 @@ export default function HomePage() {
         <div className="mx-auto grid max-w-[80rem] items-center gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
           <Reveal y={26}>
             <div className="relative">
-              <img src={AWARD_PHOTO} alt="Prêmio de Mérito Técnico 2024 recebido pelo Projeto Superando Limites da UFT" loading="lazy" className="aspect-[4/3] w-full rounded-sm object-cover" />
+              <img src={AWARD_PHOTO} alt="Prêmio de Mérito Técnico 2024 recebido pelo Projeto Superando Limites da UFT" loading="lazy" className="aspect-[4/3] w-full rounded-sm object-cover object-top" />
               <span className="absolute -bottom-3 -right-3 hidden h-20 w-20 border-4 border-[#FF7900] sm:block" aria-hidden="true" />
             </div>
           </Reveal>
@@ -434,7 +434,7 @@ export default function HomePage() {
       <footer className="bg-[#171717] py-14 text-white">
         <div className="mx-auto flex max-w-[80rem] flex-col gap-10 px-4 sm:px-6 md:flex-row md:items-start md:justify-between">
           <div className="max-w-sm">
-            <img src={LOGO_CIRCULAR} alt="Desafio Superando Limites" className="h-16 w-16 rounded-full object-cover" />
+            <img src={LOGO_CIRCULAR} alt="Desafio Superando Limites" className="h-24 w-auto" />
             <p className="mt-5 text-sm leading-relaxed text-white/60">
               Desafio Superando Limites — bike, caminhada e corrida. Metas mensais, acompanhamento pelo
               Strava e medalha entregue em todo o Brasil.
