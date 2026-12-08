@@ -138,7 +138,9 @@ body.present #fs{display:none}
   @page{size:1920px 1080px;margin:0}
   html,body{overflow:visible;height:auto;background:none}
   #viewport{position:static;display:block}
-  #deck{transform:none!important;height:auto}
+  #deck{transform:none!important;height:auto;position:static!important;left:auto;top:auto;margin:0!important}
+  #viewport{height:auto!important;overflow:visible}
+  #playBtn,#rotateHint{display:none!important}
   .slide{position:relative;opacity:1;visibility:visible;height:1080px;page-break-after:always;break-after:page}
   .bar-fill,.stack div{width:var(--w)!important;transition:none}
   .band .track{animation:none}
@@ -177,8 +179,13 @@ body.present #fs{display:none}
     <div>
       <div class="eyebrow">O projeto</div>
       <div class="h2" style="margin-top:28px">Qualidade de vida para <span class="o">quem faz a educação</span></div>
-      <p class="lead" style="margin-top:44px">O Superando Limites na Secretaria da Educação faz parte do <b>PROBEM</b> e integra a política de <b>qualidade de vida e valorização</b> dos professores, técnicos e contratados de toda a rede estadual de ensino do Tocantins.</p>
-      <img src="img/probem.png" alt="PROBEM" style="height:110px;margin-top:56px">
+      <p class="lead" style="margin-top:30px">O Superando Limites na Secretaria da Educação faz parte do <b>PROBEM</b> e integra a política de <b>qualidade de vida e valorização</b> dos professores, técnicos e contratados de toda a rede estadual de ensino do Tocantins. Em 2026, o desafio aconteceu em <b>três etapas mensais</b>:</p>
+      <div style="display:flex;gap:14px;margin-top:22px">
+        <span class="pill" style="font-size:22px;padding:12px 26px">Setembro</span>
+        <span class="pill" style="font-size:22px;padding:12px 26px">Outubro</span>
+        <span class="pill" style="font-size:22px;padding:12px 26px">Novembro</span>
+      </div>
+      <img src="img/probem.png" alt="PROBEM" style="height:84px;margin-top:30px">
     </div>
     <div>
       <div class="eyebrow" style="color:var(--ink)">Como funciona · <span class="o">gamificação</span></div>
@@ -212,7 +219,70 @@ body.present #fs{display:none}
   <div class="foot" style="right:700px"><span>Desafio <b>Superando Limites</b> · PROBEM / SEDUC</span><span class="pg"></span></div>
 </section>
 
-<!-- 4 · QUEM RESPONDEU -->
+<!-- 4 · OS 3 MESES EM NÚMEROS -->
+<section class="slide light" data-title="Os 3 meses em números">
+  <div class="pad">
+    <div class="eyebrow">Setembro · Outubro · Novembro</div>
+    <div class="h2" style="margin-top:28px">Os três meses <span class="o">em números</span></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:40px;margin-top:56px">
+      <div><div class="num" style="font-size:130px" data-count="1776">1.776</div><p class="small muted" style="margin-top:12px;font-size:24px">inscrições somando os três meses</p></div>
+      <div><div class="num o" style="font-size:130px" data-count="888">888</div><p class="small muted" style="margin-top:12px;font-size:24px">metas batidas, ou seja, <b style="color:var(--ink)">888 medalhas</b> conquistadas</p></div>
+      <div><div class="num" style="font-size:130px" data-count="55">55</div><p class="small muted" style="margin-top:12px;font-size:24px">municípios do Tocantins com servidores inscritos</p></div>
+      <div><div class="num" style="font-size:130px"><span data-count="120">120</span><span style="font-size:70px"> mil km</span></div><p class="small muted" style="margin-top:12px;font-size:24px">percorridos, o equivalente a <b style="color:var(--ink)">3 voltas na Terra</b></p></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:90px;margin-top:64px;align-items:start">
+      <div>
+        <div class="legend" style="margin-top:0;font-size:21px;gap:34px"><span><i style="background:#CFC8BA"></i>Inscrições</span><span><i style="background:var(--orange)"></i>Metas batidas</span></div>
+        <div style="display:flex;flex-direction:column;gap:26px;margin-top:26px">
+          <div style="display:grid;grid-template-columns:170px 1fr;gap:24px;align-items:center"><div class="h3" style="font-size:40px">Setembro</div><div class="bars" style="gap:8px;--lab:0px"><div class="bar-row" style="grid-template-columns:1fr 120px"><div class="bar-track" style="height:30px"><div class="bar-fill soft" style="--w:100%" title="Inscrições: 846"></div></div><div class="bar-val" style="font-size:36px;color:#9b958a">846</div></div><div class="bar-row" style="grid-template-columns:1fr 120px"><div class="bar-track" style="height:30px"><div class="bar-fill" style="--w:38.7%" title="Metas batidas: 327"></div></div><div class="bar-val" style="font-size:36px">327</div></div></div></div>
+          <div style="display:grid;grid-template-columns:170px 1fr;gap:24px;align-items:center"><div class="h3" style="font-size:40px">Outubro</div><div class="bars" style="gap:8px;--lab:0px"><div class="bar-row" style="grid-template-columns:1fr 120px"><div class="bar-track" style="height:30px"><div class="bar-fill soft" style="--w:57.2%" title="Inscrições: 484"></div></div><div class="bar-val" style="font-size:36px;color:#9b958a">484</div></div><div class="bar-row" style="grid-template-columns:1fr 120px"><div class="bar-track" style="height:30px"><div class="bar-fill" style="--w:35.3%" title="Metas batidas: 299"></div></div><div class="bar-val" style="font-size:36px">299</div></div></div></div>
+          <div style="display:grid;grid-template-columns:170px 1fr;gap:24px;align-items:center"><div class="h3" style="font-size:40px">Novembro</div><div class="bars" style="gap:8px;--lab:0px"><div class="bar-row" style="grid-template-columns:1fr 120px"><div class="bar-track" style="height:30px"><div class="bar-fill soft" style="--w:52.7%" title="Inscrições: 446"></div></div><div class="bar-val" style="font-size:36px;color:#9b958a">446</div></div><div class="bar-row" style="grid-template-columns:1fr 120px"><div class="bar-track" style="height:30px"><div class="bar-fill" style="--w:31%" title="Metas batidas: 262"></div></div><div class="bar-val" style="font-size:36px">262</div></div></div></div>
+        </div>
+      </div>
+      <div class="card" style="padding:40px 44px">
+        <div class="eyebrow" style="font-size:18px">Metas batidas por inscrição</div>
+        <div style="display:flex;align-items:flex-end;gap:18px;margin-top:22px">
+          <div><div class="num" style="font-size:84px;color:#9b958a">39%</div><div class="small muted" style="font-size:18px">set</div></div>
+          <div class="num o" style="font-size:60px;padding-bottom:34px">→</div>
+          <div><div class="num o" style="font-size:84px">62%</div><div class="small muted" style="font-size:18px">out</div></div>
+          <div class="num o" style="font-size:60px;padding-bottom:34px">→</div>
+          <div><div class="num o" style="font-size:84px">59%</div><div class="small muted" style="font-size:18px">nov</div></div>
+        </div>
+        <p class="small muted" style="margin-top:20px;font-size:21px">Depois da grande onda de inscrições de setembro, <b style="color:var(--ink)">6 em cada 10</b> inscritos bateram a meta em outubro e novembro.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Resultados oficiais de setembro, outubro e novembro/2026</span><span class="pg"></span></div>
+</section>
+
+<!-- 5 · ALÉM DA MEDALHA -->
+<section class="slide dark" data-title="Além da medalha">
+  <svg class="trail" viewBox="0 0 1920 1080" style="opacity:.45"><path d="M-20 1010 C 500 990, 900 900, 1300 920 S 1800 840, 1960 780"/></svg>
+  <div class="pad">
+    <div class="eyebrow">Além da medalha</div>
+    <div class="h2" style="margin-top:28px">Quem começou, <span class="o">se movimentou</span></div>
+    <div style="display:grid;grid-template-columns:1.15fr 1fr;gap:100px;margin-top:44px;align-items:start">
+      <div>
+        <div class="stat-hero"><div class="num o" style="font-size:200px;white-space:nowrap">2 <span style="font-size:100px">em</span> 3</div><div style="padding-bottom:26px;white-space:nowrap"><div class="h3" style="font-size:42px">bateram a meta</div><div class="h3" style="font-size:42px;color:#bdbdbd">entre quem registrou</div><div class="h3" style="font-size:42px;color:#bdbdbd">atividade no app</div></div></div>
+        <div class="stack" style="margin-top:36px;height:70px">
+          <div style="--w:67.2%;background:var(--orange)" title="Bateram a meta: 888 (67%)"></div>
+          <div style="--w:32.8%;background:var(--orange-3)" title="Se movimentaram sem bater a meta: 433 (33%)"></div>
+        </div>
+        <div class="legend" style="margin-top:20px;gap:36px"><span><i style="background:var(--orange)"></i>Bateram a meta <b>888 · 67%</b></span><span><i style="background:var(--orange-3)"></i>Se movimentaram, sem bater <b>433 · 33%</b></span></div>
+        <p class="small muted" style="margin-top:18px;font-size:18px">Base: 1.322 participações com quilometragem registrada em set, out e nov. Outras 451 inscrições não registraram atividade.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <div class="eyebrow" style="font-size:18px;color:#bdbdbd">Quem se movimentou e não bateu a meta…</div>
+        <div class="card" style="flex-direction:row;align-items:center;gap:32px;padding:30px 40px"><div class="num o" style="font-size:84px;width:270px;flex:none;white-space:nowrap"><span data-count="16">16</span>,6 mil</div><p class="small" style="font-size:23px;color:#ddd">km percorridos no total, uma média de <b style="color:#fff">38 km por mês</b> para cada um</p></div>
+        <div class="card" style="flex-direction:row;align-items:center;gap:32px;padding:30px 40px"><div class="num o" style="font-size:84px;width:270px;flex:none;white-space:nowrap" data-count="41" data-suffix="%">41%</div><p class="small" style="font-size:23px;color:#ddd">fizeram <b style="color:#fff">30 km ou mais no mês</b>, cerca de 1 km por dia</p></div>
+        <div class="card" style="flex-direction:row;align-items:center;gap:32px;padding:30px 40px"><div class="num o" style="font-size:84px;width:270px;flex:none;white-space:nowrap" data-count="38" data-suffix="%">38%</div><p class="small" style="font-size:23px;color:#ddd">passaram da <b style="color:#fff">metade da meta</b> que eles mesmos escolheram</p></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Resultados oficiais de setembro, outubro e novembro/2026</span><span class="pg"></span></div>
+</section>
+
+<!-- 6 · QUEM RESPONDEU -->
 <section class="slide light" data-title="Quem respondeu">
   <div class="pad">
     <div class="eyebrow">A pesquisa de satisfação</div>
@@ -458,7 +528,7 @@ body.present #fs{display:none}
   function countUp(el){
     var target=+el.dataset.count, pre=el.dataset.prefix||'', suf=el.dataset.suffix||'', t0=null, d=1100;
     function step(ts){ if(!t0)t0=ts; var k=Math.min(1,(ts-t0)/d); k=1-Math.pow(1-k,3);
-      el.textContent=pre+Math.round(target*k)+suf; if(k<1) requestAnimationFrame(step); }
+      el.textContent=pre+Math.round(target*k).toLocaleString('pt-BR')+suf; if(k<1) requestAnimationFrame(step); }
     requestAnimationFrame(step);
   }
   function go(i){
