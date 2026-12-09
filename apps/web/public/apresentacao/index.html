@@ -133,6 +133,7 @@ body.present #fs{display:none}
 #rotateHint{display:none;position:fixed;left:50%;top:calc(16px + env(safe-area-inset-top));transform:translateX(-50%);z-index:20;background:rgba(30,30,30,.9);color:#ddd;font:500 13px/1.3 var(--sans);padding:10px 16px;border-radius:999px;white-space:nowrap;transition:opacity .6s}
 @media (orientation:portrait){body.present #rotateHint{display:block}}
 @media (orientation:landscape) and (max-height:520px){body.present #nav{opacity:.55;gap:8px;bottom:6px;right:10px;left:auto}body.present #nav button{width:36px;height:36px;font-size:17px}body.present #nav #count{min-width:44px;font-size:12px}}
+.v2{display:block;height:820px;width:461px;object-fit:cover;background:#111;border-radius:8px;border:4px solid var(--orange);box-shadow:0 10px 30px rgba(0,0,0,.18)}
 /* vídeos */
 .vgrid{display:flex;justify-content:center;gap:44px;margin-top:40px}
 .vcard{width:340px;margin:0}
@@ -140,6 +141,10 @@ body.present #fs{display:none}
 .vcard figcaption{margin-top:14px;border-top:3px solid var(--orange);padding-top:10px}
 .vcard figcaption b{display:block;font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:28px;line-height:1.05}
 .vcard figcaption span{display:block;font-size:15px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--muted-l);margin-top:4px}
+/* capa de seção: mural de cards */
+.cardwall{position:absolute;inset:0;overflow:hidden}
+.cardwall-in{position:absolute;left:560px;top:-260px;width:1900px;display:grid;grid-template-columns:repeat(7,240px);gap:18px;transform:rotate(-8deg);transform-origin:center}
+.cardwall-in img{width:240px;height:300px;object-fit:cover;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.45)}
 @media print{
   .doc-hint{display:none!important}
   @page{size:1920px 1080px;margin:0}
@@ -196,16 +201,14 @@ body.present #fs{display:none}
         <span class="pill" style="font-size:22px;padding:12px 26px">Outubro</span>
         <span class="pill" style="font-size:22px;padding:12px 26px">Novembro</span>
       </div>
-      <img src="img/probem.png" alt="PROBEM" style="height:84px;margin-top:30px">
-    </div>
-    <div>
-      <div class="eyebrow" style="color:var(--ink)">Como funciona · <span class="o">gamificação</span></div>
-      <div style="display:flex;flex-direction:column;gap:22px;margin-top:34px">
-        <div class="card" style="flex-direction:row;gap:34px;align-items:center;padding:32px 40px"><div class="num o" style="font-size:96px;width:120px;flex:none">01</div><div><div class="h3">Escolhe a modalidade</div><p class="small muted" style="margin-top:6px">Corrida, caminhada ou ciclismo.</p></div></div>
-        <div class="card" style="flex-direction:row;gap:34px;align-items:center;padding:32px 40px"><div class="num o" style="font-size:96px;width:120px;flex:none">02</div><div><div class="h3">Define a própria meta</div><p class="small muted" style="margin-top:6px">Cada servidor estipula quantos km vai cumprir em 30 dias.</p></div></div>
-        <div class="card" style="flex-direction:row;gap:34px;align-items:center;padding:32px 40px"><div class="num o" style="font-size:96px;width:120px;flex:none">03</div><div><div class="h3">Registra no aplicativo</div><p class="small muted" style="margin-top:6px">As atividades são acompanhadas pelo app, semana a semana.</p></div></div>
-        <div class="card" style="flex-direction:row;gap:34px;align-items:center;padding:32px 40px;background:var(--ink);color:#fff;border-color:var(--ink)"><div class="num o" style="font-size:96px;width:120px;flex:none">04</div><div><div class="h3">Bateu a meta? Medalha!</div><p class="small" style="margin-top:6px;color:#bdbdbd">A conquista do mês chega na forma de uma medalha.</p></div></div>
+      <div style="display:flex;align-items:center;gap:40px;margin-top:30px">
+        <img src="img/probem.png" alt="PROBEM" style="height:84px">
+        <img src="img/logo-escura.png" alt="Desafio Superando Limites" style="height:112px">
+        <img src="img/seduc.png" alt="SEDUC Tocantins" style="height:112px;mix-blend-mode:multiply">
       </div>
+    </div>
+    <div style="display:flex;justify-content:center;align-items:center">
+      <video class="v2" src="videos2/desafio.mp4" poster="videos2/desafio.jpg" controls playsinline preload="none"></video>
     </div>
   </div>
   <div class="foot"><span>Desafio <b>Superando Limites</b> · PROBEM / SEDUC</span><span class="pg"></span></div>
@@ -213,7 +216,7 @@ body.present #fs{display:none}
 
 <!-- 3 · PARTICIPAÇÃO -->
 <section class="slide dark" data-title="Inscritos">
-  <div class="photo" style="position:absolute;right:0;top:0;bottom:0;width:640px;border-radius:0;background-image:linear-gradient(90deg,#171717 0%,rgba(23,23,23,0) 30%),url(img/estrada.jpg);background-position:center 60%"></div>
+  <div class="photo" style="position:absolute;right:0;top:0;bottom:0;width:640px;border-radius:0;background-image:url(img/estrada.jpg);background-position:center 60%"></div>
   <div class="pad" style="right:640px;padding-right:60px">
     <div class="eyebrow">Participação</div>
     <div class="h2" style="margin-top:28px">A procura <span class="o">superou</span> a meta</div>
@@ -294,6 +297,48 @@ body.present #fs{display:none}
   <div class="foot"><span>Resultados oficiais de setembro, outubro e novembro/2026</span><span class="pg"></span></div>
 </section>
 
+<!-- CAPA · AVALIAÇÃO DO PROJETO -->
+<section class="slide dark" data-title="Avaliação do projeto">
+  <div class="cardwall"><div class="cardwall-in"><img src="cards/card01.jpg" alt=""><img src="cards/card02.jpg" alt=""><img src="cards/card03.jpg" alt=""><img src="cards/card04.jpg" alt=""><img src="cards/card05.jpg" alt=""><img src="cards/card06.jpg" alt=""><img src="cards/card07.jpg" alt=""><img src="cards/card08.jpg" alt=""><img src="cards/card09.jpg" alt=""><img src="cards/card10.jpg" alt=""><img src="cards/card11.jpg" alt=""><img src="cards/card12.jpg" alt=""><img src="cards/card13.jpg" alt=""><img src="cards/card14.jpg" alt=""><img src="cards/card04.jpg" alt=""><img src="cards/card10.jpg" alt=""><img src="cards/card09.jpg" alt=""><img src="cards/card03.jpg" alt=""><img src="cards/card06.jpg" alt=""><img src="cards/card08.jpg" alt=""><img src="cards/card02.jpg" alt=""><img src="cards/card05.jpg" alt=""><img src="cards/card01.jpg" alt=""><img src="cards/card14.jpg" alt=""><img src="cards/card11.jpg" alt=""><img src="cards/card07.jpg" alt=""><img src="cards/card13.jpg" alt=""><img src="cards/card12.jpg" alt=""></div></div>
+  <div style="position:absolute;inset:0;background:linear-gradient(90deg,#171717 0%,#171717 38%,rgba(23,23,23,.55) 62%,rgba(23,23,23,.15) 100%)"></div>
+  <div class="pad" style="padding-top:300px">
+    <div class="eyebrow">Pesquisa de satisfação</div>
+    <div class="h1" style="margin-top:34px;font-size:180px">Avaliação<br><span class="ul">do projeto</span></div>
+    <p class="lead" style="margin-top:46px;max-width:760px">A partir daqui, o que os <b>próprios participantes</b> responderam sobre o desafio.</p>
+  </div>
+  <div class="foot"><span>Desafio <b>Superando Limites</b> · PROBEM / SEDUC</span><span class="pg"></span></div>
+</section>
+
+<!-- 5 · SATISFAÇÃO -->
+<section class="slide dark" data-title="Satisfação">
+  <svg class="trail" viewBox="0 0 1920 1080" style="opacity:.5"><path d="M-20 1000 C 500 980, 900 880, 1300 900 S 1800 820, 1960 760"/></svg>
+  <div class="pad">
+    <div class="eyebrow">Satisfação</div>
+    <div class="h2" style="margin-top:28px">Praticamente todos <span class="o">aprovaram</span></div>
+    <div style="display:grid;grid-template-columns:1.25fr 1fr;gap:110px;margin-top:90px;align-items:start">
+      <div>
+        <div class="stat-hero"><div class="num o" style="font-size:300px" data-count="99" data-suffix="%">99%</div><div style="padding-bottom:40px;white-space:nowrap"><div class="h3" style="font-size:52px">satisfeitos ou</div><div class="h3" style="font-size:52px">muito satisfeitos</div></div></div>
+        <div class="stack" style="margin-top:50px">
+          <div style="--w:86.4%;background:var(--orange)" title="Muito satisfeito: 95 (86%)"></div>
+          <div style="--w:12.7%;background:var(--orange-3)" title="Satisfeito: 14 (13%)"></div>
+          <div style="--w:0.9%;background:#6b6b6b" title="Pouco satisfeito: 1 (1%)"></div>
+        </div>
+        <div class="legend">
+          <span><i style="background:var(--orange)"></i>Muito satisfeito <b>86%</b></span>
+          <span><i style="background:var(--orange-3)"></i>Satisfeito <b>13%</b></span>
+          <span><i style="background:#6b6b6b"></i>Pouco satisfeito <b>1%</b></span>
+        </div>
+      </div>
+      <div class="card" style="background:var(--orange);border:0;padding:56px 56px 50px">
+        <div class="num" style="font-size:240px;color:#fff" data-count="100" data-suffix="%">100%</div>
+        <div class="h3" style="font-size:54px;margin-top:14px;color:#fff">querem que o desafio continue no próximo ano</div>
+        <p class="small" style="margin-top:22px;color:#fff;opacity:.85">110 de 110 participantes responderam “Sim, quero que o desafio continue”.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Pesquisa de satisfação · nov/2026 · 110 respostas</span><span class="pg"></span></div>
+</section>
+
 <!-- 6 · QUEM RESPONDEU -->
 <section class="slide light" data-title="Quem respondeu">
   <div class="pad">
@@ -323,36 +368,6 @@ body.present #fs{display:none}
           <div class="bar-row"><div class="bar-lab" style="font-size:22px">Itacajá</div><div class="bar-track" style="height:28px"><div class="bar-fill" style="--w:17.5%"></div></div><div class="bar-val" style="font-size:34px">7</div></div>
           <div class="bar-row"><div class="bar-lab" style="font-size:22px">Outros 24 municípios</div><div class="bar-track" style="height:28px"><div class="bar-fill soft" style="--w:100%"></div></div><div class="bar-val" style="font-size:34px">40</div></div>
         </div>
-      </div>
-    </div>
-  </div>
-  <div class="foot"><span>Pesquisa de satisfação · nov/2026 · 110 respostas</span><span class="pg"></span></div>
-</section>
-
-<!-- 5 · SATISFAÇÃO -->
-<section class="slide dark" data-title="Satisfação">
-  <svg class="trail" viewBox="0 0 1920 1080" style="opacity:.5"><path d="M-20 1000 C 500 980, 900 880, 1300 900 S 1800 820, 1960 760"/></svg>
-  <div class="pad">
-    <div class="eyebrow">Satisfação</div>
-    <div class="h2" style="margin-top:28px">Praticamente todos <span class="o">aprovaram</span></div>
-    <div style="display:grid;grid-template-columns:1.25fr 1fr;gap:110px;margin-top:90px;align-items:start">
-      <div>
-        <div class="stat-hero"><div class="num o" style="font-size:300px" data-count="99" data-suffix="%">99%</div><div style="padding-bottom:40px;white-space:nowrap"><div class="h3" style="font-size:52px">satisfeitos ou</div><div class="h3" style="font-size:52px">muito satisfeitos</div></div></div>
-        <div class="stack" style="margin-top:50px">
-          <div style="--w:86.4%;background:var(--orange)" title="Muito satisfeito: 95 (86%)"></div>
-          <div style="--w:12.7%;background:var(--orange-3)" title="Satisfeito: 14 (13%)"></div>
-          <div style="--w:0.9%;background:#6b6b6b" title="Pouco satisfeito: 1 (1%)"></div>
-        </div>
-        <div class="legend">
-          <span><i style="background:var(--orange)"></i>Muito satisfeito <b>86%</b></span>
-          <span><i style="background:var(--orange-3)"></i>Satisfeito <b>13%</b></span>
-          <span><i style="background:#6b6b6b"></i>Pouco satisfeito <b>1%</b></span>
-        </div>
-      </div>
-      <div class="card" style="background:var(--orange);border:0;padding:56px 56px 50px">
-        <div class="num" style="font-size:240px;color:#fff" data-count="100" data-suffix="%">100%</div>
-        <div class="h3" style="font-size:54px;margin-top:14px;color:#fff">querem que o desafio continue no próximo ano</div>
-        <p class="small" style="margin-top:22px;color:#fff;opacity:.85">110 de 110 participantes responderam “Sim, quero que o desafio continue”.</p>
       </div>
     </div>
   </div>
@@ -449,16 +464,33 @@ body.present #fs{display:none}
   <div class="foot"><span>Depoimentos da pesquisa de satisfação · nov/2026</span><span class="pg"></span></div>
 </section>
 
+<!-- DEPOIMENTOS EM VÍDEO -->
+<section class="slide light" data-title="Depoimentos em vídeo">
+  <div class="pad" style="padding-top:96px">
+    <div class="eyebrow">A voz dos participantes</div>
+    <div class="h2" style="margin-top:22px;font-size:96px">Depoimentos <span class="o">em vídeo</span></div>
+    <div class="vgrid">
+      <figure class="vcard"><video src="videos/videos/depoimento1.mp4" poster="videos/videos/depoimento1.jpg" controls playsinline preload="none"></video><figcaption><b>Depoimento</b><span>em vídeo</span></figcaption></figure>
+      <figure class="vcard"><video src="videos/videos/depoimento3.mp4" poster="videos/videos/depoimento3.jpg" controls playsinline preload="none"></video><figcaption><b>Depoimento</b><span>em vídeo</span></figcaption></figure>
+      <figure class="vcard"><video src="videos/videos/depoimento4.mp4" poster="videos/videos/depoimento4.jpg" controls playsinline preload="none"></video><figcaption><b>Depoimento</b><span>em vídeo</span></figcaption></figure>
+      <figure class="vcard"><video src="videos/videos/depoimento2.mp4" poster="videos/videos/depoimento2.jpg" controls playsinline preload="none"></video><figcaption><b>Leylla Aires dos Santos</b><span>Terceirizada · Rio Sono</span></figcaption></figure>
+    </div>
+  </div>
+  <div class="foot"><span>Vídeos enviados pelos participantes · 2026</span><span class="pg"></span></div>
+</section>
+
 <!-- 10 · FOTOS -->
 <section class="slide dark" data-title="Fotos">
   <div style="position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:1fr 1fr;gap:6px">
     <div class="photo" style="border-radius:0;grid-column:span 2;background-image:url(img/sre.jpg)"></div>
     <div class="photo" style="border-radius:0;background-image:url(img/cefaa.jpg);background-position:center 70%"></div>
-    <div class="photo" style="border-radius:0;background-image:url(img/dupla.jpg);background-position:center 30%"></div>
-    <div class="photo" style="border-radius:0;background-image:url(img/trio.jpg);background-position:center 40%"></div>
-    <div class="photo" style="border-radius:0;background-image:url(img/deborah.jpg);background-position:center 70%"></div>
-    <div class="photo" style="border-radius:0;grid-column:span 2;background-image:url(img/selfie.jpg)"></div>
-    <div class="photo" style="border-radius:0;grid-column:span 2;background-image:url(img/lizarda.jpg)"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/medalhas-homem.jpg);background-position:center 40%"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/ivana.jpg);background-position:center 30%"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/camisa-medalhas.jpg);background-position:center 45%"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/tres-medalhas.jpg);background-position:center 55%"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/corrida-noite.jpg);background-position:center 40%"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/camisa-entrega.jpg);background-position:center 45%"></div>
+    <div class="photo" style="border-radius:0;background-image:url(fotos/camisa-dupla.jpg);background-position:30% center"></div>
   </div>
   <div style="position:absolute;left:0;right:0;bottom:0;height:440px;background:linear-gradient(0deg,rgba(17,17,17,.95) 25%,rgba(17,17,17,0))"></div>
   <div style="position:absolute;left:150px;bottom:110px;right:150px">
@@ -466,6 +498,19 @@ body.present #fs{display:none}
     <div class="h2" style="margin-top:22px;font-size:120px">Conquistas em <span class="o">todo o Tocantins</span></div>
   </div>
   <div class="foot" style="color:#9a9a9a"><span>Fotos compartilhadas pelos participantes · set–nov/2026</span><span class="pg"></span></div>
+</section>
+
+<!-- MAIS DEPOIMENTOS EM VÍDEO -->
+<section class="slide dark" data-title="Mais depoimentos em vídeo">
+  <div class="pad" style="display:grid;grid-template-columns:1fr 470px;gap:110px;align-items:center">
+    <div>
+      <div class="eyebrow">A voz dos participantes</div>
+      <div class="h2" style="margin-top:28px">Mais um <span class="o">depoimento</span></div>
+      <div class="who" style="margin-top:56px;max-width:620px"><b style="font-size:52px">Erinaldo Félix</b><span style="font-size:22px">Maurilândia do Tocantins</span></div>
+    </div>
+    <video class="v2" src="videos2/erinaldo.mp4" poster="videos2/erinaldo.jpg" controls playsinline preload="none"></video>
+  </div>
+  <div class="foot"><span>Vídeos enviados pelos participantes · 2026</span><span class="pg"></span></div>
 </section>
 
 <!-- 11 · O QUE PEDEM -->
@@ -487,21 +532,6 @@ body.present #fs{display:none}
     </div>
   </div>
   <div class="foot"><span>Sugestões da pesquisa de satisfação · nov/2026</span><span class="pg"></span></div>
-</section>
-
-<!-- DEPOIMENTOS EM VÍDEO -->
-<section class="slide light" data-title="Depoimentos em vídeo">
-  <div class="pad" style="padding-top:96px">
-    <div class="eyebrow">A voz dos participantes</div>
-    <div class="h2" style="margin-top:22px;font-size:96px">Depoimentos <span class="o">em vídeo</span></div>
-    <div class="vgrid">
-      <figure class="vcard"><video src="videos/videos/depoimento1.mp4" poster="videos/videos/depoimento1.jpg" controls playsinline preload="none"></video><figcaption><b>Depoimento</b><span>em vídeo</span></figcaption></figure>
-      <figure class="vcard"><video src="videos/videos/depoimento3.mp4" poster="videos/videos/depoimento3.jpg" controls playsinline preload="none"></video><figcaption><b>Depoimento</b><span>em vídeo</span></figcaption></figure>
-      <figure class="vcard"><video src="videos/videos/depoimento4.mp4" poster="videos/videos/depoimento4.jpg" controls playsinline preload="none"></video><figcaption><b>Depoimento</b><span>em vídeo</span></figcaption></figure>
-      <figure class="vcard"><video src="videos/videos/depoimento2.mp4" poster="videos/videos/depoimento2.jpg" controls playsinline preload="none"></video><figcaption><b>Leylla Aires dos Santos</b><span>Terceirizada · Rio Sono</span></figcaption></figure>
-    </div>
-  </div>
-  <div class="foot"><span>Vídeos enviados pelos participantes · 2026</span><span class="pg"></span></div>
 </section>
 
 <!-- 12 · ENCERRAMENTO -->
